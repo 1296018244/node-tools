@@ -1,1 +1,1 @@
-socks://06H1HBSPVCM53MFT2B7OQAQERB4FKPQIIQ0SDLF6BD1C9UVC72V9RUA794:@fireside.bringyour.com:7117#URnetwork-US-Northbrook-Comcast-Cable-Communications,-LLC-Clean
+socks://06H2BMS2078I6IRGC19FTD204VQER7RLS5AA06JTU9QQAD43PUV8I98DIC:@crisp.bringyour.com:7153#URnetwork-US-Philadelphia-Comcast-Cable-Communications,-LLC-Clean
