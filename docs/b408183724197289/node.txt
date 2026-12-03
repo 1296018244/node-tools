@@ -1,1 +1,1 @@
-socks://06H2BMS2078I6IRGC19FTD204VQER7RLS5AA06JTU9QQAD43PUV8I98DIC:@crisp.bringyour.com:7153#URnetwork-US-Philadelphia-Comcast-Cable-Communications,-LLC-Clean
+socks://06H3L3U82RS83LMTN6MPHJA4T61FAQHB8P93LG1JQA413LMOBNI4NTG3BG:@by-us-fmt-5-edge-4.bringyour.com:7117#URnetwork-US-Anaheim-Charter-Communications-Clean
